@@ -1,0 +1,214 @@
+{
+  "tokens": 3072,
+  "window": 512,
+  "baseline": {
+    "perplexity": 12.789064673441628,
+    "nll": 2.5485904833968474,
+    "tokens_scored": 3071,
+    "seconds": 19.60201600001892
+  },
+  "sweep": {
+    "INT8 g128 asym": {
+      "perplexity": 12.77542967184059,
+      "nll": 2.547523769327733,
+      "tokens_scored": 3071,
+      "seconds": 19.428790707985172,
+      "compression": 3.878787878787879,
+      "rel_fro_mean": 0.006440459720042235,
+      "delta_pct": -0.10661453319063544
+    },
+    "INT8 g128 sym": {
+      "perplexity": 12.843741935568687,
+      "nll": 2.5528566838087148,
+      "tokens_scored": 3071,
+      "seconds": 18.44290279201232,
+      "compression": 3.9384615384615387,
+      "rel_fro_mean": 0.00732162309756834,
+      "delta_pct": 0.42753135997978686
+    },
+    "INT4 g256 asym": {
+      "perplexity": 17.395731888621555,
+      "nll": 2.856224882373667,
+      "tokens_scored": 3071,
+      "seconds": 18.739045624999562,
+      "compression": 7.733882212336498,
+      "rel_fro_mean": 0.12165039497953171,
+      "delta_pct": 36.0203606190713
+    },
+    "INT4 g128 asym": {
+      "perplexity": 16.46148685213384,
+      "nll": 2.8010235224046522,
+      "tokens_scored": 3071,
+      "seconds": 18.380447458999697,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10949142714628414,
+      "delta_pct": 28.715330420672107
+    },
+    "INT4 g64 asym": {
+      "perplexity": 15.261114990561458,
+      "nll": 2.725308089410005,
+      "tokens_scored": 3071,
+      "seconds": 18.53009120799834,
+      "compression": 7.111111111111111,
+      "rel_fro_mean": 0.09556206010881382,
+      "delta_pct": 19.329406647332124
+    },
+    "INT4 g32 asym": {
+      "perplexity": 14.614087598766217,
+      "nll": 2.6819859675187234,
+      "tokens_scored": 3071,
+      "seconds": 17.861380540998653,
+      "compression": 6.4,
+      "rel_fro_mean": 0.08168435792963631,
+      "delta_pct": 14.270182940856632
+    },
+    "INT4 g128 sym": {
+      "perplexity": 18.20935375662691,
+      "nll": 2.901935404731256,
+      "tokens_scored": 3071,
+      "seconds": 20.407347708998714,
+      "compression": 7.757575757575758,
+      "rel_fro_mean": 0.1323121152087597,
+      "delta_pct": 42.382216538800606
+    },
+    "INT4 g64 sym": {
+      "perplexity": 16.638396421770217,
+      "nll": 2.811713061865282,
+      "tokens_scored": 3071,
+      "seconds": 18.13051533300313,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.11784342119393688,
+      "delta_pct": 30.09861820718049
+    },
+    "INT3 g64 asym": {
+      "perplexity": 36.635297559749084,
+      "nll": 3.6010121898595226,
+      "tokens_scored": 3071,
+      "seconds": 18.889277957991,
+      "compression": 9.142857142857142,
+      "rel_fro_mean": 0.20489219004122114,
+      "delta_pct": 186.45798965914733
+    },
+    "INT2 g64 asym": {
+      "perplexity": 608112.8734660832,
+      "nll": 13.318115790866168,
+      "tokens_scored": 3071,
+      "seconds": 18.1760185000021,
+      "compression": 12.8,
+      "rel_fro_mean": 0.4811582009107557,
+      "delta_pct": 4754844.079131282
+    }
+  },
+  "by_layer_type": {
+    "attn.q": {
+      "perplexity": 12.90132216545197,
+      "nll": 2.5573297995614213,
+      "tokens_scored": 3071,
+      "seconds": 18.090309749997687,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10949356986608046,
+      "delta_pct": 0.8777615476717571
+    },
+    "attn.k": {
+      "perplexity": 12.84554142685353,
+      "nll": 2.5529967804601004,
+      "tokens_scored": 3071,
+      "seconds": 18.043753083999036,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.11234579478653434,
+      "delta_pct": 0.44160190642544805
+    },
+    "attn.v": {
+      "perplexity": 13.414767168033514,
+      "nll": 2.5963561276355422,
+      "tokens_scored": 3071,
+      "seconds": 18.78578199999174,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.11714551857086869,
+      "delta_pct": 4.8924804946154445
+    },
+    "attn.o": {
+      "perplexity": 13.01406166720726,
+      "nll": 2.5660304395898628,
+      "tokens_scored": 3071,
+      "seconds": 17.884078083996428,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10732649277140359,
+      "delta_pct": 1.759292016349497
+    },
+    "mlp.gate": {
+      "perplexity": 13.166052114424442,
+      "nll": 2.5776417072958218,
+      "tokens_scored": 3071,
+      "seconds": 18.229782667011023,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10622380701420332,
+      "delta_pct": 2.9477326967130306
+    },
+    "mlp.up": {
+      "perplexity": 13.555320777797446,
+      "nll": 2.6067791475763697,
+      "tokens_scored": 3071,
+      "seconds": 18.821032749983715,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10570238052953464,
+      "delta_pct": 5.991494483150609
+    },
+    "mlp.down": {
+      "perplexity": 13.7163507368138,
+      "nll": 2.6185886056366514,
+      "tokens_scored": 3071,
+      "seconds": 17.859826917003375,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10820242648536384,
+      "delta_pct": 7.250616734293461
+    },
+    "attn.all": {
+      "perplexity": 13.969533794873506,
+      "nll": 2.636878800834673,
+      "tokens_scored": 3071,
+      "seconds": 17.79224829201121,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.11157784399872177,
+      "delta_pct": 9.230300663685718
+    },
+    "mlp.all": {
+      "perplexity": 15.153857204089253,
+      "nll": 2.7182551004800453,
+      "tokens_scored": 3071,
+      "seconds": 17.641187125002034,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10670953800970061,
+      "delta_pct": 18.490738697713088
+    }
+  },
+  "by_depth": {
+    "blocks 0-7 (early)": {
+      "perplexity": 13.828850989931446,
+      "nll": 2.626757061236924,
+      "tokens_scored": 3071,
+      "seconds": 18.128243874991313,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10719161129441564,
+      "delta_pct": 8.130276474784647
+    },
+    "blocks 8-15 (middle)": {
+      "perplexity": 13.728216228571595,
+      "nll": 2.619453293537325,
+      "tokens_scored": 3071,
+      "seconds": 20.78761591698276,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.10986679632002642,
+      "delta_pct": 7.343395151329979
+    },
+    "blocks 16-23 (late)": {
+      "perplexity": 13.978548621623654,
+      "nll": 2.6375239132204493,
+      "tokens_scored": 3071,
+      "seconds": 19.392765416007023,
+      "compression": 7.529411764705882,
+      "rel_fro_mean": 0.11141587382441033,
+      "delta_pct": 9.300789217620931
+    }
+  }
+}
