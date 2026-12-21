@@ -124,7 +124,7 @@ Every correctness test passed the whole time. Float64 is *more* precise, so the 
 
 Quantized decode measures within noise of fp32, because weights are dequantized to fp32 before the matmul. That is deliberate: it isolates the *quality* cost, which is what the study measures. Throughput gains need a real INT4 kernel.
 
-Where the time actually goes, per decode token ([`results/profile.json`](results/profile.json)): **96.9% is matmul**, and the three MLP projections are 65% on their own. That is the case for a GPU kernel, and it also caps every non-matmul optimization at 3.1% of the budget.
+Where the time actually goes, per decode token ([`results/profile.json`](results/profile.json)): **95% is matmul**, and the three MLP projections are 65% on their own. That is the case for a GPU kernel, and it also caps every non-matmul optimization at 5% of the budget.
 
 Reproduce with `python scripts/bench.py` and `python scripts/profile_forward.py`.
 

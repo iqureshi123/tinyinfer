@@ -76,7 +76,7 @@ class ProfiledQwen2(Qwen2):
             v = M.repeat_kv(v, cfg.kv_groups)
 
         with stage("attention"):
-            scores = (q @ k.transpose(0, 2, 1)) / np.sqrt(hd)
+            scores = (q @ k.transpose(0, 2, 1)) * np.float32(1.0 / np.sqrt(hd))
             scores = scores + mask
             attn = M.softmax(scores, axis=-1) @ v
             attn = attn.transpose(1, 0, 2).reshape(seq, n_q * hd)
