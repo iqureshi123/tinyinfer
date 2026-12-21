@@ -64,7 +64,7 @@ The degradation is **not gradual**. INT8 is indistinguishable from fp32, INT4 is
 | g128 **sym** | +42.38% |
 | g64 **sym** | +30.10% |
 
-Shrinking groups from 256 to 32 cuts the loss by more than half for ~17% less compression. And at equal group size, dropping the zero point costs about as much as doubling the group — symmetric g64 (+30.10%) is barely better than asymmetric g128 (+28.72%) while storing more metadata. The extra zero point pays for itself.
+Shrinking groups from 256 to 32 cuts the loss by more than half for ~17% less compression. And at equal group size, dropping the zero point costs about as much as doubling the group — symmetric g64 (+30.10%) is slightly worse than asymmetric g128 (+28.72%) at the same 7.53× compression. The extra zero point pays for itself.
 
 ### 3. MLP is twice as fragile as attention
 
